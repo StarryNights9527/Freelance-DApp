@@ -1,0 +1,59 @@
+# 环境变量（包含敏感信息，禁止提交）
+.env
+.env.*
+!.env.example
+
+# Go 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# 数据库文件
+*.db
+*.db-shm
+*.db-wal
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 其他
+*.log
+
+# 文档（只保留 README.md）
+/docs/
+交易报错分析.md
+开发流程文档.md
+开发进度报告.md
+需求文档.md
+
+# 前端构建产物
+frontend/dist/
+frontend/node_modules/
+zuoye/freelancer-frontend/node_modules/
+zuoye/freelancer-frontend/dist/
+
+# 合约构建产物
+zuoye/node_modules/
+zuoye/ignition/deployments/
+zuoye/contracts/node_modules/
+zuoye/artifacts/
+zuoye/cache/
+
+# 其他临时目录
+zuoye/.agents/
+backend/data/
+frontend/screenshot.js
+
+# 临时文件
+*.swp
+*.swo
+*~
+.DS_Store
