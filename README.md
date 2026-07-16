@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Freelance DApp
 
 基于以太坊智能合约的去中心化自由职业者平台，结合 IPFS 存储与 Go 后端，实现链上任务发布、赏金托管、作品提交与争议仲裁。
@@ -257,3 +258,4 @@ npm run dev
 ## License
 
 MIT
+
